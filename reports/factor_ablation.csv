@@ -1,0 +1,7 @@
+Variant,Holdout return (%),Holdout max drawdown (%),Holdout win rate (%),Holdout trades,Profit factor
+All five factors,-2.4486602358522847,2.4486602358522847,0.0,3,0.0
+Without Trend,0.0,0.0,0.0,0,0.0
+Without Momentum,-0.5401197648817635,0.5401197648817635,0.0,1,0.0
+Without Macd,-0.5401197648817635,0.5401197648817635,0.0,1,0.0
+Without Volatility,-2.4486602358522847,2.4486602358522847,0.0,3,0.0
+Without Volume,-2.4486602358522847,2.4486602358522847,0.0,3,0.0

@@ -1,0 +1,4 @@
+entry_date,exit_date,entry_price,exit_price,quantity,pnl,return_pct,entry_score,entry_trend_score,entry_momentum_score,entry_macd_score,entry_volatility_score,entry_volume_score,entry_reason,exit_reason
+2026-01-05,2026-01-06,1586.4613199358823,1550.1359999970657,63,-2486.100787301223,-2.289707254903939,3,1,1,1,0,0,"BUY signal: trend=1, momentum=1, MACD=1, volatility=0, relative_volume=0",stop_loss
+2026-05-08,2026-05-12,1420.1468349089125,1356.8859654870078,70,-4622.653155561048,-4.454530184265226,3,1,1,1,0,0,"BUY signal: trend=1, momentum=1, MACD=1, volatility=0, relative_volume=0",stop_loss
+2026-11-11,2026-12-16,1334.1667499999999,1262.3495382244698,69,-5134.547236399061,-5.382926217845707,3,1,1,1,0,0,"BUY signal: trend=1, momentum=1, MACD=1, volatility=0, relative_volume=0",stop_loss

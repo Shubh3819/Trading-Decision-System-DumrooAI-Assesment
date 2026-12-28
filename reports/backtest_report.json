@@ -1,0 +1,72 @@
+{
+  "symbol": "RELIANCE.NS",
+  "source": "Yahoo Finance",
+  "first_date": "2021-12-28",
+  "last_date": "2026-12-28",
+  "daily_observations": 1235,
+  "split": "chronological 80/20",
+  "training_metrics": {
+    "total_return_pct": 3.8510456350099087,
+    "cagr_pct": 0.985507576740452,
+    "max_drawdown_pct": 3.2325975287567754,
+    "win_rate_pct": 53.84615384615385,
+    "trades": 26,
+    "profit_factor": 1.4642456087389741
+  },
+  "holdout_metrics": {
+    "total_return_pct": -2.4486602358522847,
+    "cagr_pct": -2.5381907117088987,
+    "max_drawdown_pct": 2.4486602358522847,
+    "win_rate_pct": 0.0,
+    "trades": 3,
+    "profit_factor": 0.0
+  },
+  "buy_and_hold_training_metrics": {
+    "total_return_pct": 36.29075633463052,
+    "cagr_pct": 8.36712772358792,
+    "max_drawdown_pct": 27.15957616650838,
+    "buy_date": "2022-01-24",
+    "sell_date": "2025-12-30",
+    "quantity": 445,
+    "initial_cash": 500000.0,
+    "final_equity_after_exit_costs": 681453.7816731526,
+    "commission_bps_per_side": 10.0,
+    "slippage_bps_per_side": 5.0
+  },
+  "buy_and_hold_holdout_metrics": {
+    "total_return_pct": -19.99754115422642,
+    "cagr_pct": -20.655912531969122,
+    "max_drawdown_pct": 26.900541436916104,
+    "buy_date": "2025-12-31",
+    "sell_date": "2026-12-28",
+    "quantity": 325,
+    "initial_cash": 500000.0,
+    "final_equity_after_exit_costs": 400012.2942288679,
+    "commission_bps_per_side": 10.0,
+    "slippage_bps_per_side": 5.0
+  },
+  "strategy_minus_buy_and_hold_return_pp": {
+    "training": -32.43971069962061,
+    "holdout": 17.548880918374135
+  },
+  "costs": {
+    "commission_bps_per_side": 10,
+    "slippage_bps_per_side": 5
+  },
+  "risk_settings": {
+    "daily_profit_target_fraction": 0.01,
+    "risk_fraction_per_trade": 0.01,
+    "daily_loss_limit_fraction": 0.02,
+    "max_drawdown_limit_fraction": 0.05,
+    "max_exposure_fraction": 0.2
+  },
+  "factor_scoring": {
+    "trend": "bullish +1, bearish -1, mixed/unclear 0; BUY requires trend +1",
+    "momentum": "RSI >= 55: +1; RSI <= 45: -1; otherwise 0",
+    "macd": "MACD above signal and above zero: +1; below signal and below zero: -1; otherwise 0",
+    "volatility": "ATR/close > 4%: -1; otherwise 0",
+    "relative_volume": "volume ratio >= 1.1: +1; below 0.75: -1; otherwise 0"
+  },
+  "benchmark_methodology": "Buy-and-hold buys at the first session open and liquidates at the last session close of each identical training/holdout partition. Entry and exit commission and slippage are included. The benchmark does not use QuantFive's position-sizing or risk-stop rules.",
+  "warning": "Historical backtest is not a guarantee of future results."
+}
